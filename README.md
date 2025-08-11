@@ -62,3 +62,4 @@ As análises resultaram em conclusões claras e estratégias acionáveis para ot
 #### 🔗 **Recursos Adicionais**
 
 * [Link da apresentação em slides](https://docs.google.com/presentation/d/1mg0j6sRNRlmzs785L4GY4z8TI1yX2-h2/edit?usp=drive_link&ouid=109636467116130483568&rtpof=true&sd=true)
+* [Link do vídeo explicativo](https://drive.google.com/file/d/10L-GlkxCf9xrpu2rJ9fqAu7BhMx_KeBN/view?usp=drive_link)
